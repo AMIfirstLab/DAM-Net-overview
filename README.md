@@ -1,7 +1,9 @@
 # DAM-Net
 
-> [!NOTE]
-> **Code availability.** The [implementation repository](https://github.com/AMIfirstLab/DAM-Net) is private. This page preserves the original project documentation and figures. References to a public demo describe the previously published implementation. Running the examples or opening linked source files requires access to the implementation repository.
+> [!IMPORTANT]
+> **Project file access.** The complete project files are stored in the [private implementation repository](https://github.com/AMIfirstLab/DAM-Net). [See the actual file paths and access status](#project-file-access). Only authorized collaborators can open or download files labeled **Private**.
+>
+> References to a public demo describe the previously published implementation. Running the examples requires access to the implementation repository.
 
 This repository is the official implementation of DAM-Net: Densely Attention Mechanism-Based Network for COVID-19 Detection in chest X-rays.
 
@@ -31,22 +33,17 @@ To show how each part of our model effects the results we have performed ablatio
   <img width="500" height="100" src=images/ablation.PNG>
 </p>
 
-<details>
-<summary>Project file structure</summary>
+## Project file access
 
-```text
-DAM-Net/
-├── README.md [public]
-├── images/
-│   ├── ablation.PNG [public]
-│   ├── comp_table.PNG [public]
-│   └── model.PNG [public]
-├── data_loaders.py [private]
-├── info.txt [private]
-├── model.py [private]
-├── requirements.txt [private]
-├── training_script.py [private]
-└── utils.py [private]
-```
-
-</details>
+| File path | Access |
+| --- | --- |
+| [`README.md`](./README.md) | Public |
+| [`data_loaders.py`](https://github.com/AMIfirstLab/DAM-Net/blob/8c881459b371150f1f8c06f8d23b046249b3029e/data_loaders.py) | **Private** |
+| [`images/ablation.PNG`](./images/ablation.PNG) | Public |
+| [`images/comp_table.PNG`](./images/comp_table.PNG) | Public |
+| [`images/model.PNG`](./images/model.PNG) | Public |
+| [`info.txt`](https://github.com/AMIfirstLab/DAM-Net/blob/8c881459b371150f1f8c06f8d23b046249b3029e/info.txt) | **Private** |
+| [`model.py`](https://github.com/AMIfirstLab/DAM-Net/blob/8c881459b371150f1f8c06f8d23b046249b3029e/model.py) | **Private** |
+| [`requirements.txt`](https://github.com/AMIfirstLab/DAM-Net/blob/8c881459b371150f1f8c06f8d23b046249b3029e/requirements.txt) | **Private** |
+| [`training_script.py`](https://github.com/AMIfirstLab/DAM-Net/blob/8c881459b371150f1f8c06f8d23b046249b3029e/training_script.py) | **Private** |
+| [`utils.py`](https://github.com/AMIfirstLab/DAM-Net/blob/8c881459b371150f1f8c06f8d23b046249b3029e/utils.py) | **Private** |
